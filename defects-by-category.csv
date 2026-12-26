@@ -1,0 +1,10 @@
+defect_type,affected_domains,prevalence_pct
+Grade F overall posture,236,52.6%
+Missing HTTP security headers (CSP/HSTS/XFO),183,40.8%
+DMARC p=none (unenforced),158,35.2%
+WCAG / EU EAA accessibility barrier,131,29.2%
+Unverified 3rd-party checkout scripts (PCI 6.4.3),107,23.8%
+Missing DMARC rua reporting,105,23.4%
+Weak or missing SPF,101,22.5%
+No DMARC record,65,14.5%
+Verified compliance gap,1,0.2%

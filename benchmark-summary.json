@@ -1,0 +1,186 @@
+{
+  "dataset": "2026 EU & UK D2C Web Compliance Benchmark",
+  "publisher": "SlateRule (https://slaterule.com)",
+  "snapshot_date_utc": "2026-12-26",
+  "sample_size_unique_domains": 449,
+  "methodology": "Aggregate public DNS (SPF/DMARC/MX via DNS-over-HTTPS) and public HTTP response header / HTML markup telemetry across 449 unique European, UK, Nordic, and international D2C storefronts audited between 24–26 December 2026. Strictly anonymized aggregate statistics; no personal data or private contact information.",
+  "by_compliance_category": [
+    {
+      "compliance_category": "DMARCPulse (Email Auth / DMARC)",
+      "audited_domains": "158",
+      "share_pct": "35.2%"
+    },
+    {
+      "compliance_category": "ScriptVouch (PCI DSS 4.0.1 / 6.4.3 SRI)",
+      "audited_domains": "110",
+      "share_pct": "24.5%"
+    },
+    {
+      "compliance_category": "EAAPulse (EU EAA / WCAG 2.1 AA)",
+      "audited_domains": "108",
+      "share_pct": "24.1%"
+    },
+    {
+      "compliance_category": "BreachRate (Security Headers & Cyber Hygiene)",
+      "audited_domains": "73",
+      "share_pct": "16.3%"
+    }
+  ],
+  "by_country_market": [
+    {
+      "country": "International (.com)",
+      "audited_domains": "118",
+      "share_pct": "26.3%"
+    },
+    {
+      "country": "United Kingdom",
+      "audited_domains": "97",
+      "share_pct": "21.6%"
+    },
+    {
+      "country": "Germany",
+      "audited_domains": "67",
+      "share_pct": "14.9%"
+    },
+    {
+      "country": "Netherlands",
+      "audited_domains": "47",
+      "share_pct": "10.5%"
+    },
+    {
+      "country": "Denmark",
+      "audited_domains": "31",
+      "share_pct": "6.9%"
+    },
+    {
+      "country": "Ireland",
+      "audited_domains": "16",
+      "share_pct": "3.6%"
+    },
+    {
+      "country": "Iceland",
+      "audited_domains": "13",
+      "share_pct": "2.9%"
+    },
+    {
+      "country": "Sweden",
+      "audited_domains": "12",
+      "share_pct": "2.7%"
+    },
+    {
+      "country": "Belgium",
+      "audited_domains": "9",
+      "share_pct": "2.0%"
+    },
+    {
+      "country": "Austria",
+      "audited_domains": "9",
+      "share_pct": "2.0%"
+    },
+    {
+      "country": "EU (pan-European)",
+      "audited_domains": "6",
+      "share_pct": "1.3%"
+    },
+    {
+      "country": "Switzerland",
+      "audited_domains": "5",
+      "share_pct": "1.1%"
+    },
+    {
+      "country": "Norway",
+      "audited_domains": "4",
+      "share_pct": "0.9%"
+    },
+    {
+      "country": "Finland",
+      "audited_domains": "4",
+      "share_pct": "0.9%"
+    },
+    {
+      "country": "Other (.net)",
+      "audited_domains": "3",
+      "share_pct": "0.7%"
+    },
+    {
+      "country": "France",
+      "audited_domains": "3",
+      "share_pct": "0.7%"
+    },
+    {
+      "country": "Other (.coffee)",
+      "audited_domains": "2",
+      "share_pct": "0.4%"
+    },
+    {
+      "country": "Spain",
+      "audited_domains": "1",
+      "share_pct": "0.2%"
+    },
+    {
+      "country": "Other (.cc)",
+      "audited_domains": "1",
+      "share_pct": "0.2%"
+    },
+    {
+      "country": "Other (.brussels)",
+      "audited_domains": "1",
+      "share_pct": "0.2%"
+    }
+  ],
+  "by_verified_defect": [
+    {
+      "defect_type": "Grade F overall posture",
+      "affected_domains": "236",
+      "prevalence_pct": "52.6%"
+    },
+    {
+      "defect_type": "Missing HTTP security headers (CSP/HSTS/XFO)",
+      "affected_domains": "183",
+      "prevalence_pct": "40.8%"
+    },
+    {
+      "defect_type": "DMARC p=none (unenforced)",
+      "affected_domains": "158",
+      "prevalence_pct": "35.2%"
+    },
+    {
+      "defect_type": "WCAG / EU EAA accessibility barrier",
+      "affected_domains": "131",
+      "prevalence_pct": "29.2%"
+    },
+    {
+      "defect_type": "Unverified 3rd-party checkout scripts (PCI 6.4.3)",
+      "affected_domains": "107",
+      "prevalence_pct": "23.8%"
+    },
+    {
+      "defect_type": "Missing DMARC rua reporting",
+      "affected_domains": "105",
+      "prevalence_pct": "23.4%"
+    },
+    {
+      "defect_type": "Weak or missing SPF",
+      "affected_domains": "101",
+      "prevalence_pct": "22.5%"
+    },
+    {
+      "defect_type": "No DMARC record",
+      "affected_domains": "65",
+      "prevalence_pct": "14.5%"
+    },
+    {
+      "defect_type": "Verified compliance gap",
+      "affected_domains": "1",
+      "prevalence_pct": "0.2%"
+    }
+  ],
+  "live_tools": {
+    "hub": "https://slaterule.com",
+    "compare_domains": "https://slaterule.com/compare",
+    "atlas": "https://slaterule.com/atlas",
+    "glossary": "https://slaterule.com/atlas/glossary",
+    "stacks": "https://slaterule.com/stacks",
+    "mcp": "https://slaterule.com/mcp"
+  }
+}
